@@ -1,0 +1,8 @@
+{
+  "name": "shipshape",
+  "description": "A pre-ship review board: a design engineer, a security engineer, and a co-founder review your project before you ship it.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Lkzam"
+  }
+}

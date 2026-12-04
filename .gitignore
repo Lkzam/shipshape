@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs / env
+*.log
+.env
+.env.*
+
+# Generated reports from the skill
+shipshape-report.md

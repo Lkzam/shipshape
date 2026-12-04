@@ -1,0 +1,13 @@
+{
+  "name": "shipshape",
+  "owner": {
+    "name": "Lkzam"
+  },
+  "plugins": [
+    {
+      "name": "shipshape",
+      "source": "./",
+      "description": "A pre-ship review board: a design engineer, a security engineer, and a co-founder review your project before you ship it."
+    }
+  ]
+}
